@@ -44,3 +44,15 @@
 **相关已有工作**：2611.12141 报告 Kronos-small 在股指期货日内的预测离散度约为实际波动的 1.5 倍。这和我们的发现一致，属于部分重叠，但对象是期货、单一序列、日内频率。
 
 **改写后的问题 O4′**：在 A 股日频截面上，按生成方式的不同模型族（采样式的 Kronos，分位数或点预测的 Chronos-Bolt、TimesFM），预测幅度相对于可预测性上界分别是趋平还是过度离散？这一差异能否解释"路径误差改善、截面排序和收益却不稳健"？CalibRank 式的微调能否同时修正两种失败模式？立项前要先补一次关键词查重，用"over-dispersed / overconfident forecasts foundation model returns"等检索词。
+
+### O4′ 补充查重（2026-11-30）
+检索词：overdispersed / overconfident forecasts time series foundation model stock returns；generative financial foundation model forecast variance calibration；arXiv 摘要检索 `Kronos AND rollout`、`"foundation model" AND "Chinese stocks"`（均为 0 条）。
+
+| 文献 | 与 O4′ 的关系 |
+|---|---|
+| Nguyen 等, arXiv 2609.37715（2026-09-29），Volatility-Clustering Adaptation | **最接近**：认为只用下一个 token 的交叉熵微调金融基础模型是不够的，加入平方收益自相关的惩罚，让自回归展开的方差结构贴近实际。这是训练方法，**不研究预测幅度相对可预测性的问题**，不比较模型族，也不涉及 A 股截面 |
+| Bulut, arXiv 2610.25822（2026-10-19），Conflicting History | 研究冲突的历史数据如何影响基础模型的收益预测（主要是模拟加 56 个资产），不涉及幅度或模型族 |
+| Adler 等, arXiv 2510.16060（ICLR 2026） | 一般意义上的时序基础模型校准：总体不系统地过度或不足自信，但长期限预测偏过度自信；不是金融数据 |
+| Upadhyay, arXiv 2611.12141 | Kronos-small 在期货日内预测的离散度约为实际波动的 1.5 倍（见上文） |
+
+**结论：部分重叠，可以立项。** 没有找到在 A 股截面上比较采样式和分位数/点预测式模型族的预测幅度相对于可预测性的研究。2609.37715 和 2611.12141 要作为必须引用并说明差异的工作。
