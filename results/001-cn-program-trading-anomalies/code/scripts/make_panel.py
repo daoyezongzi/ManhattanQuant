@@ -1,6 +1,6 @@
-"""从 Plutus 正式数据集 finData/cn_ashare 构建 Themis 的日频面板与市场面板。
+"""从作者私有数据仓库 Plutus 的 finData/cn_ashare 构建日频面板与市场面板。
 
-数据只从 Plutus 读取（规范见 D:/Github_Storage/Plutus/SPEC.md）；本项目不再保存行情缓存。
+需设置环境变量 PLUTUS_ROOT 指向数据仓库根目录（数据范围见 ../DATA.md）。
 派生口径（与 legacy_make_panel_from_raw.py 相同）：停牌日价格沿用上一收盘价；前复权 = 价格 × adj_factor /
 该股最后一个 adj_factor；PE、PB、流通市值最多前填 5 个交易日；float_mcap_20d 为 20 日均值。
 输出 data/clean/panel_daily.parquet、data/clean/market_daily.parquet。
@@ -12,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-PLUTUS = Path(os.environ.get("PLUTUS_ROOT", r"D:\Github_Storage\Plutus")) / "finData" / "cn_ashare"
+PLUTUS = Path(os.environ["PLUTUS_ROOT"]) / "finData" / "cn_ashare"
 OUT = ROOT / "data" / "clean"
 INDEX_NAMES = {"000300.SH": "csi300", "000905.SH": "csi500", "000852.SH": "csi1000",
                "932000.CSI": "csi2000", "000001.SH": "sse"}

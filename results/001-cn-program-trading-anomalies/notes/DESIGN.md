@@ -120,7 +120,7 @@ D^k_t = α + β_1 · Post^E_t + β_2 · Ann^E_t + ε_t          （NW 滞后 4 �
 
 ## 5. 数据
 
-**已有，可复用（来自 `D:\Github_Storage\Aletheia`，只读；代码复制到本项目后使用，不直接 import）：**
+**已有，可复用（来自作者的另一个研究项目，只读；代码复制到本项目后使用，不直接 import）：**
 - `universe_pit.parquet`：2010-01-04 至 2026-08-12，沪深 300、中证 500、中证 1000 的历史成分，主键唯一；
 - `kfactors.weekly`：周度因子、`fwd_ret_5`、可买可卖标记（涨跌停、停牌）、退市处理；
 - `kreval`：`ic_series`、`residualize`、`fama_macbeth`、`newey_west_mean_test`、`quantile_portfolios`、`backtest_long_short`、`spanning_alpha`。

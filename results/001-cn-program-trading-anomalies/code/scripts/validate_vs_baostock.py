@@ -1,4 +1,4 @@
-"""与 Aletheia 的 BaoStock 缓存（只读）逐日对照 Themis 面板。
+"""与 BaoStock 独立缓存（只读，环境变量 BAOSTOCK_DIR 指向其 adjust_2/adjust_3 所在目录）逐日对照面板。
 
 BaoStock adjust_3 为不复权、adjust_2 为前复权。比较：不复权收盘价、日收益（前复权）、换手、PE、PB、ST、停牌。
 输出 outputs/validation_baostock.csv 与 outputs/validation_baostock.json。
@@ -10,7 +10,9 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-BS = Path(r"D:\Github_Storage\Aletheia\data\raw\2021-01-01_2026-10-31")
+import os  # noqa: E402
+
+BS = Path(os.environ["BAOSTOCK_DIR"])
 OUT = ROOT / "outputs"
 
 
