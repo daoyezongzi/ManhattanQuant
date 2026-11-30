@@ -1,0 +1,4 @@
+**/code/data/
+**/code/outputs/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,20 @@
+{
+ "codes_compared": 538,
+ "rows_compared": 733301,
+ "close_equal_share": 1.0,
+ "ret_abs_diff_p99": 4.440892098500626e-16,
+ "ret_abs_diff_max": 0.024083636904729033,
+ "ret_corr": 0.9999987647832977,
+ "turn_rel_diff_median": 0.0,
+ "turn_within_1pct_share": 0.9978781014333056,
+ "pe_within_1pct_share": 0.959978347609803,
+ "pb_within_1pct_share": 0.8055566583931033,
+ "st_agree_share": 1.0,
+ "st_bs_rows": 7757,
+ "st_ts_rows": 7757,
+ "st_bs_only": 0,
+ "st_ts_only": 0,
+ "susp_agree_share": 1.0,
+ "susp_bs_only": 0,
+ "susp_ts_only": 0
+}
