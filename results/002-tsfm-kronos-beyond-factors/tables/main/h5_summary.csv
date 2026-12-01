@@ -1,0 +1,2 @@
+sample_count,n_eligible_with_signal,n_missing_paths,n_incomplete_paths,n_missing_target_or_anchor,n_scored,n_ties,chi2,chi2_df,chi2_p,coverage_80,n_crps_pairs,crps_kronos,crps_gaussian,run
+10,86009,0,0,0,86009,0,69047.20833866223,10,0.0,0.35159111255798814,86009,0.050464562154721296,0.031858021447355625,T5
