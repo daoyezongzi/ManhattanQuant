@@ -1,0 +1,7 @@
+spec,expected_dates,available_dates,signal_rows,target,run
+oos,109,109,86009,fwd_ret_5,T5
+pre,75,75,59510,fwd_ret_5,T5
+close,109,109,86009,fwd_ret_5_close,T5
+industry,109,109,86009,fwd_ret_5,T5
+csi300,109,109,32132,fwd_ret_5,T5
+base,109,0,0,fwd_ret_5,T5

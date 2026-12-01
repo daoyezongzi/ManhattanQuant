@@ -1,0 +1,13 @@
+[project]
+name = "kreval"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "statsmodels"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+main = ["pyarrow>=15", "matplotlib", "tabulate"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
